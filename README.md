@@ -1,13 +1,10 @@
-# Bonjour, je suis Brahim MAHANDI 👋
+# Bonjour, je suis Brahim MAHANDI
 
-**Élève ingénieur en Génie des Systèmes Industriels, option Mécatronique**, à l'EHEIM Oujda (Maroc).
-Je m'intéresse à l'automatisme industriel, à l'informatique industrielle et à l'utilisation des données et de l'IA pour améliorer la production.
+Je suis élève ingénieur en Génie des Systèmes Industriels, option Mécatronique, à l'EHEIM Oujda (Maroc). Je travaille surtout sur l'automatisme industriel et l'informatique industrielle, et j'utilise de plus en plus les données et l'IA pour suivre et améliorer une production.
 
-🎯 **Je recherche un stage de fin d'études (PFE) en 2027** en automatisme, mécatronique ou génie industriel, au Maroc.
+Je cherche un stage de fin d'études (PFE) pour 2027 au Maroc, en automatisme, en mécatronique ou en génie industriel.
 
----
-
-## 🛠️ Compétences
+## Compétences
 
 | Domaine | Outils |
 |---|---|
@@ -15,9 +12,9 @@ Je m'intéresse à l'automatisme industriel, à l'informatique industrielle et �
 | Systèmes embarqués | Microcontrôleurs PIC (assembleur), capteurs (DHT11) |
 | CAO | CATIA V5 |
 | Programmation | Python, Django, HTML / CSS / JavaScript |
-| Données & IA | pandas, scikit-learn, Dash / Plotly, Streamlit, API de modèles de langage |
+| Données et IA | pandas, scikit-learn, Dash / Plotly, Streamlit, API de modèles de langage |
 
-## 🚀 Projets
+## Projets
 
 | Projet | Description | Technologies |
 |---|---|---|
@@ -27,16 +24,16 @@ Je m'intéresse à l'automatisme industriel, à l'informatique industrielle et �
 | [brahim-ia](https://github.com/mhandibrahim6-del/brahim-ia) | Assistant étudiant qui répond aussi à des questions sur un PDF | Streamlit, Llama 3.3 (Groq) |
 | [sahbi-service](https://github.com/mhandibrahim6-del/sahbi-service) | Application web de réservation de services à domicile | HTML, CSS, JavaScript |
 
-## 🏭 Expérience
+## Expérience
 
-**Stagiaire – Madiha Plast** (recyclage plastique, Had Soualem) · juillet – septembre 2026
-Automatisme et variation de vitesse : programmation d'une partie de l'automate, paramétrage du variateur, participation à la mise en service d'une ligne, aux côtés de l'ingénieur responsable.
+Stagiaire chez Madiha Plast (recyclage plastique, Had Soualem), de juillet à septembre 2026.
+J'ai travaillé sur l'automatisme et la variation de vitesse d'une ligne, sous la direction de l'ingénieur responsable. J'ai programmé une partie de l'automate, paramétré le variateur et pris part à la mise en service.
 
-## 🎓 Formation
+## Formation
 
-- **Cycle ingénieur – Génie des Systèmes Industriels, option Mécatronique**, EHEIM Oujda · 2024 – 2027
-- **DEUG – Sciences Industrielles**, EST Oujda, Université Mohammed Premier
+- Cycle ingénieur en Génie des Systèmes Industriels, option Mécatronique, EHEIM Oujda (2024 à 2027)
+- DEUG Sciences Industrielles, EST Oujda, Université Mohammed Premier
 
-## 📫 Contact
+## Contact
 
-✉️ mhandibrahim6@gmail.com
+mhandibrahim6@gmail.com
